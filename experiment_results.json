@@ -1,0 +1,118 @@
+{
+  "clean_test_metrics": {
+    "accuracy": 0.7704918032786885,
+    "precision": 0.7878787878787878,
+    "recall": 0.7878787878787878,
+    "specificity": 0.75,
+    "f1_score": 0.7878787878787878,
+    "balanced_accuracy": 0.7689393939393939,
+    "roc_auc": 0.816017316017316,
+    "pr_auc": 0.8568345505215939,
+    "mcc": 0.5378787878787878,
+    "kappa": 0.5378787878787878,
+    "confusion_matrix": [
+      [
+        21,
+        7
+      ],
+      [
+        7,
+        26
+      ]
+    ],
+    "tn": 21,
+    "fp": 7,
+    "fn": 7,
+    "tp": 26,
+    "fpr": 0.25,
+    "fnr": 0.21212121212121213
+  },
+  "raw_test_metrics": {
+    "accuracy": 0.9804878048780488,
+    "precision": 1.0,
+    "recall": 0.9619047619047619,
+    "specificity": 1.0,
+    "f1_score": 0.9805825242718447,
+    "balanced_accuracy": 0.980952380952381,
+    "roc_auc": 0.9996190476190476,
+    "pr_auc": 0.9996439697374278,
+    "mcc": 0.9617215942820588,
+    "kappa": 0.9609895337773549,
+    "confusion_matrix": [
+      [
+        100,
+        0
+      ],
+      [
+        4,
+        101
+      ]
+    ],
+    "tn": 100,
+    "fp": 0,
+    "fn": 4,
+    "tp": 101,
+    "fpr": 0.0,
+    "fnr": 0.0380952380952381
+  },
+  "best_ensemble_name": "Stacking Ensemble (LGBM Meta)",
+  "best_threshold": 0.54,
+  "reference_comparison": [
+    {
+      "Metric": "Accuracy",
+      "Reference Paper": "0.9800",
+      "Proposed Model": "0.7705",
+      "Absolute Improvement": "-0.2095",
+      "Percentage Improvement": "-21.38%"
+    },
+    {
+      "Metric": "Precision",
+      "Reference Paper": "0.9880",
+      "Proposed Model": "0.7879",
+      "Absolute Improvement": "-0.2001",
+      "Percentage Improvement": "-20.26%"
+    },
+    {
+      "Metric": "Recall",
+      "Reference Paper": "0.9870",
+      "Proposed Model": "0.7879",
+      "Absolute Improvement": "-0.1991",
+      "Percentage Improvement": "-20.17%"
+    },
+    {
+      "Metric": "F1-Score",
+      "Reference Paper": "0.9840",
+      "Proposed Model": "0.7879",
+      "Absolute Improvement": "-0.1961",
+      "Percentage Improvement": "-19.93%"
+    },
+    {
+      "Metric": "Specificity",
+      "Reference Paper": "0.9750",
+      "Proposed Model": "0.7500",
+      "Absolute Improvement": "-0.2250",
+      "Percentage Improvement": "-23.08%"
+    },
+    {
+      "Metric": "ROC-AUC",
+      "Reference Paper": "0.9700",
+      "Proposed Model": "0.8160",
+      "Absolute Improvement": "-0.1540",
+      "Percentage Improvement": "-15.87%"
+    },
+    {
+      "Metric": "AUPRC",
+      "Reference Paper": "0.9800",
+      "Proposed Model": "0.8568",
+      "Absolute Improvement": "-0.1232",
+      "Percentage Improvement": "-12.57%"
+    },
+    {
+      "Metric": "MCC",
+      "Reference Paper": "0.9600",
+      "Proposed Model": "0.5379",
+      "Absolute Improvement": "-0.4221",
+      "Percentage Improvement": "-43.97%"
+    }
+  ]
+}
