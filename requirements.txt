@@ -8,3 +8,4 @@ seaborn
 joblib
 scipy
 gunicorn
+flask-cors
